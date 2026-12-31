@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">සිංහල AI සහායක</string>
+    <string name="accessibility_service_label">සිංහල AI දුරකථන පාලනය</string>
+    <string name="accessibility_service_description">ඔබේ හඬ විධාන අනුව තිරයේ ඇති බොත්තම් එබීමට, type කිරීමට සහ Apps පාලනය කිරීමට මෙම අවසරය අවශ්‍ය වේ.</string>
+</resources>
